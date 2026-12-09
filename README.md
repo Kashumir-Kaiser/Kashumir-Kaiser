@@ -45,42 +45,17 @@ I'm particularly interested in data analysis, machine learning, and software per
 
 ## `03` &nbsp; // &nbsp; Featured projects
 
-> From raw data to usable applications. From game mechanics to scalable systems.
+**[🦆 DataDuck](https://github.com/Kashumir-Kaiser/DataDuck)** &nbsp; ![DATA ENGINEERING](https://img.shields.io/badge/DATA%20ENGINEERING-0E7490?style=flat-square) ![LOCAL-FIRST](https://img.shields.io/badge/LOCAL--FIRST-B58A39?style=flat-square)  
+Converts spreadsheets and CSV files into interactive dashboards and editable Power BI projects.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Kashumir-Kaiser/DataDuck">🦆 DataDuck</a></h3>
-      <img alt="Data engineering" src="https://img.shields.io/badge/DATA%20ENGINEERING-0E7490?style=flat-square" />
-      <img alt="Local first" src="https://img.shields.io/badge/LOCAL--FIRST-B58A39?style=flat-square" />
-      <p>Turn spreadsheets and delimited files into portable, interactive HTML dashboards. Local processing, exact aggregations, and editable Power BI project exports.</p>
-      <a href="https://github.com/Kashumir-Kaiser/DataDuck">Explore project ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Kashumir-Kaiser/mmo-server-challenge/tree/optimization/submissions/million-pound-fish-Kashumir-Kaiser">🎣 Million-Pound Fish</a></h3>
-      <img alt="Game development" src="https://img.shields.io/badge/GAME%20DEV-0E7490?style=flat-square" />
-      <img alt="Performance" src="https://img.shields.io/badge/PERFORMANCE-B58A39?style=flat-square" />
-      <p>A pixel-art fishing MMO with progression, multiplayer encounters, regional bosses, and a focus on efficient server architecture. Built for the MMO Server Challenge.</p>
-      <a href="https://github.com/Kashumir-Kaiser/mmo-server-challenge/tree/optimization/submissions/million-pound-fish-Kashumir-Kaiser">Explore submission ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Kashumir-Kaiser/VN-Signal">📈 VN-Signal</a></h3>
-      <img alt="Quantitative research" src="https://img.shields.io/badge/QUANT%20RESEARCH-0E7490?style=flat-square" />
-      <img alt="In development" src="https://img.shields.io/badge/IN%20DEVELOPMENT-475569?style=flat-square" />
-      <p>A Vietnamese equity research system in development, with quota-aware ingestion, transactional data storage, and explicit data-quality gates.</p>
-      <a href="https://github.com/Kashumir-Kaiser/VN-Signal">Explore project ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Kashumir-Kaiser/vroomvalue">🚘 VroomValue</a></h3>
-      <img alt="Applied ML" src="https://img.shields.io/badge/APPLIED%20ML-0E7490?style=flat-square" />
-      <img alt="Full stack" src="https://img.shields.io/badge/FULL--STACK-B58A39?style=flat-square" />
-      <p>An end-to-end used-vehicle valuation application with CatBoost, calibrated prediction intervals, SHAP explanations, FastAPI, and Next.js.</p>
-      <a href="https://github.com/Kashumir-Kaiser/vroomvalue">Explore project ↗</a>
-    </td>
-  </tr>
-</table>
+**[🎣 Million-Pound Fish](https://github.com/Kashumir-Kaiser/mmo-server-challenge/tree/optimization/submissions/million-pound-fish-Kashumir-Kaiser)** &nbsp; ![GAME DEV](https://img.shields.io/badge/GAME%20DEV-0E7490?style=flat-square) ![PERFORMANCE](https://img.shields.io/badge/PERFORMANCE-B58A39?style=flat-square)  
+A pixel-art fishing MMO with multiplayer encounters, boss fights, and server performance optimization.
+
+**[📈 VN-Signal](https://github.com/Kashumir-Kaiser/VN-Signal)** &nbsp; ![QUANT RESEARCH](https://img.shields.io/badge/QUANT%20RESEARCH-0E7490?style=flat-square) ![IN DEVELOPMENT](https://img.shields.io/badge/IN%20DEVELOPMENT-475569?style=flat-square)  
+A Vietnamese stock research system focused on reliable data ingestion and validation.
+
+**[🚘 VroomValue](https://github.com/Kashumir-Kaiser/vroomvalue)** &nbsp; ![APPLIED ML](https://img.shields.io/badge/APPLIED%20ML-0E7490?style=flat-square) ![FULL-STACK](https://img.shields.io/badge/FULL--STACK-B58A39?style=flat-square)  
+A used-car price prediction app with explainable machine learning and calibrated price estimates.
 
 <details>
 <summary><b>More from my repositories</b></summary>
@@ -97,13 +72,11 @@ I'm particularly interested in data analysis, machine learning, and software per
 
 ## `04` &nbsp; // &nbsp; Engineering principles
 
-<table>
-  <tr>
-    <td width="33%" valign="top"><b>01 / CORRECTNESS</b><br/><br/>Define the invariants. Validate the inputs. Make failure modes explicit.</td>
-    <td width="33%" valign="top"><b>02 / PERFORMANCE</b><br/><br/>Care about memory layout, algorithms, latency, and throughput. Measure trade-offs rather than assume them.</td>
-    <td width="34%" valign="top"><b>03 / EXPERIENCE</b><br/><br/>Build interfaces and game mechanics that feel intentional, intuitive, and alive.</td>
-  </tr>
-</table>
+**Correctness** — Get the logic right and handle failures properly.
+
+**Performance** — Measure first, then optimize what matters.
+
+**Experience** — Make the software simple and enjoyable to use.
 
 ## `05` &nbsp; // &nbsp; GitHub activity
 
