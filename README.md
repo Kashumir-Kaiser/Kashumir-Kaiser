@@ -21,23 +21,9 @@
 
 ## `01` &nbsp; // &nbsp; About me
 
-I'm **Kashumir Kaiser**, a developer interested in building software that is useful, technically ambitious, and enjoyable to use. My projects span data engineering, applied machine learning, full-stack applications, and multiplayer game development.
+Hi, I'm Kashumir. I enjoy working with data, building applications, and making games. Most of my projects are a way for me to explore something new or build something I'd like to use myself.
 
-I enjoy the entire process: designing the architecture, implementing the mechanics, making the experience feel right, and then finding out how far the system can be pushed. Whether it's a data pipeline or a game server, I care about what happens beneath the interface just as much as what happens on it.
-
-```text
-  $ whoami
-  kashumir-kaiser
-
-  $ cat interests
-  > Systems engineering & performance optimization
-  > Data engineering & applied machine learning
-  > Full-stack software & interactive analytics
-  > Game mechanics, simulation & multiplayer worlds
-
-  $ cat philosophy
-  > Make it correct. Make it measurable. Make it fast.
-```
+I'm particularly interested in data analysis, machine learning, and software performance. I like experimenting with different technologies, figuring out how things work, and finding ways to make them better.
 
 ## `02` &nbsp; // &nbsp; What I work with
 
@@ -121,13 +107,7 @@ I enjoy the entire process: designing the architecture, implementing the mechani
 
 ## `05` &nbsp; // &nbsp; GitHub activity
 
-<div align="center">
-  <a href="https://github.com/Kashumir-Kaiser?tab=overview">
-    <img alt="Kashumir-Kaiser's GitHub activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kashumir-Kaiser&amp;bg_color=0B132B&amp;color=E2E8F0&amp;line=22D3EE&amp;point=F5C66B&amp;area=true&amp;area_color=164E63&amp;hide_border=true&amp;hide_title=true" />
-  </a>
-  <br/>
-  <sub>Live public contribution activity · <a href="https://github.com/Kashumir-Kaiser?tab=overview">View on GitHub</a></sub>
-</div>
+You can see my contribution calendar, recent contributions, and public activity directly on [my GitHub profile](https://github.com/Kashumir-Kaiser?tab=overview).
 
 ---
 
